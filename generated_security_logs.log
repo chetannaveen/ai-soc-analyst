@@ -1,0 +1,82 @@
+185.220.101.5 - - [15/Mar/2026:13:21:08 +0000] "GET /config HTTP/1.1" 403 1282
+185.220.101.5 - - [15/Mar/2026:13:21:08 +0000] "GET /admin HTTP/1.1" 403 1387
+192.168.1.10 - - [15/Mar/2026:13:21:08 +0000] "GET /about HTTP/1.1" 200 721
+172.16.0.8 - - [15/Mar/2026:13:21:08 +0000] "GET /home HTTP/1.1" 200 1413
+Mar 15 12:25:30 server sshd[5958]: Accepted password for chetan from 192.168.1.15 port 16332 ssh2
+Mar 15 12:52:53 server sshd[6028]: Accepted password for admin from 192.168.1.15 port 50321 ssh2
+Mar 15 13:15:15 server sshd[1397]: Accepted password for admin from 192.168.1.15 port 10502 ssh2
+Mar 15 12:56:31 server sshd[1817]: Accepted password for guest from 172.16.0.8 port 48211 ssh2
+Mar 15 12:45:03 server sshd[1523]: Accepted password for chetan from 10.0.0.2 port 46100 ssh2
+192.168.1.10 - - [15/Mar/2026:13:21:08 +0000] "GET / HTTP/1.1" 200 392
+Mar 15 13:00:58 server sshd[2263]: Accepted password for admin from 192.168.1.15 port 28530 ssh2
+185.220.101.5 - - [15/Mar/2026:13:21:08 +0000] "GET /login HTTP/1.1" 404 495
+192.168.1.15 - - [15/Mar/2026:13:21:08 +0000] "GET /products HTTP/1.1" 200 1302
+Mar 15 12:24:45 server sshd[2009]: Accepted password for guest from 192.168.1.10 port 10916 ssh2
+Mar 15 12:44:20 server sshd[8710]: Accepted password for guest from 192.168.1.10 port 19171 ssh2
+Mar 15 12:24:20 server sshd[4922]: Failed password for root from 185.220.101.5 port 15412 ssh2
+Mar 15 12:59:04 server sshd[5303]: Accepted password for root from 192.168.1.15 port 23390 ssh2
+185.220.101.5 - - [15/Mar/2026:13:21:08 +0000] "GET /login HTTP/1.1" 401 657
+185.220.101.5 - - [15/Mar/2026:13:21:08 +0000] "GET /config HTTP/1.1" 404 1026
+Mar 15 12:52:50 server sshd[6189]: Accepted password for guest from 192.168.1.10 port 33174 ssh2
+192.168.1.15 - - [15/Mar/2026:13:21:08 +0000] "GET /about HTTP/1.1" 200 1169
+185.220.101.5 - - [15/Mar/2026:13:21:08 +0000] "GET /config HTTP/1.1" 404 1016
+Mar 15 12:51:08 server sshd[5392]: Accepted password for root from 192.168.1.10 port 13906 ssh2
+Mar 15 12:52:48 server sshd[6931]: Accepted password for root from 10.0.0.2 port 10880 ssh2
+Mar 15 13:03:11 server sshd[6522]: Accepted password for chetan from 172.16.0.8 port 21139 ssh2
+192.168.1.15 - - [15/Mar/2026:13:21:08 +0000] "GET /about HTTP/1.1" 200 687
+Mar 15 12:51:25 server sshd[1165]: Accepted password for root from 172.16.0.8 port 39055 ssh2
+Mar 15 12:40:11 server sshd[2179]: Accepted password for root from 10.0.0.2 port 54465 ssh2
+Mar 15 13:15:37 server sshd[7711]: Failed password for root from 185.220.101.5 port 60565 ssh2
+172.16.0.8 - - [15/Mar/2026:13:21:08 +0000] "GET /products HTTP/1.1" 200 722
+185.220.101.5 - - [15/Mar/2026:13:21:08 +0000] "GET /phpmyadmin HTTP/1.1" 401 1387
+Mar 15 12:22:07 server sshd[8879]: Failed password for root from 185.220.101.5 port 49114 ssh2
+Mar 15 12:46:54 server sshd[4056]: Failed password for root from 185.220.101.5 port 6969 ssh2
+Mar 15 13:02:54 server sshd[3233]: Failed password for root from 185.220.101.5 port 33685 ssh2
+Mar 15 12:33:10 server sshd[6112]: Failed password for root from 185.220.101.5 port 6790 ssh2
+Mar 15 12:52:50 server sshd[2237]: Accepted password for guest from 10.0.0.2 port 23628 ssh2
+192.168.1.10 - - [15/Mar/2026:13:21:08 +0000] "GET /products HTTP/1.1" 200 876
+Mar 15 12:36:37 server sshd[8665]: Accepted password for chetan from 172.16.0.8 port 38477 ssh2
+10.0.0.2 - - [15/Mar/2026:13:21:08 +0000] "GET /about HTTP/1.1" 200 647
+Mar 15 12:33:57 server sshd[6421]: Failed password for root from 185.220.101.5 port 49512 ssh2
+Mar 15 12:22:27 server sshd[5834]: Accepted password for root from 10.0.0.2 port 63254 ssh2
+Mar 15 13:18:36 server sshd[1083]: Accepted password for chetan from 172.16.0.8 port 27186 ssh2
+185.220.101.5 - - [15/Mar/2026:13:21:08 +0000] "GET /config HTTP/1.1" 404 234
+192.168.1.15 - - [15/Mar/2026:13:21:08 +0000] "GET / HTTP/1.1" 200 581
+172.16.0.8 - - [15/Mar/2026:13:21:08 +0000] "GET / HTTP/1.1" 200 444
+172.16.0.8 - - [15/Mar/2026:13:21:08 +0000] "GET /about HTTP/1.1" 200 1066
+192.168.1.10 - - [15/Mar/2026:13:21:08 +0000] "GET / HTTP/1.1" 200 1122
+Mar 15 13:01:18 server sshd[4294]: Accepted password for chetan from 172.16.0.8 port 6568 ssh2
+10.0.0.2 - - [15/Mar/2026:13:21:08 +0000] "GET /home HTTP/1.1" 200 557
+192.168.1.15 - - [15/Mar/2026:13:21:08 +0000] "GET /products HTTP/1.1" 200 203
+Mar 15 13:17:26 server sshd[9758]: Accepted password for guest from 10.0.0.2 port 30211 ssh2
+Mar 15 13:06:07 server sshd[9486]: Failed password for root from 185.220.101.5 port 9831 ssh2
+Mar 15 13:16:59 server sshd[8620]: Accepted password for admin from 172.16.0.8 port 7235 ssh2
+172.16.0.8 - - [15/Mar/2026:13:21:08 +0000] "GET /products HTTP/1.1" 200 1308
+Mar 15 12:43:18 server sshd[4029]: Accepted password for guest from 192.168.1.10 port 56495 ssh2
+Mar 15 12:37:33 server sshd[3774]: Accepted password for root from 10.0.0.2 port 7008 ssh2
+Mar 15 12:39:35 server sshd[5236]: Failed password for root from 185.220.101.5 port 64136 ssh2
+Mar 15 13:15:38 server sshd[8744]: Accepted password for admin from 172.16.0.8 port 43897 ssh2
+172.16.0.8 - - [15/Mar/2026:13:21:08 +0000] "GET /products HTTP/1.1" 200 728
+172.16.0.8 - - [15/Mar/2026:13:21:08 +0000] "GET / HTTP/1.1" 200 448
+192.168.1.15 - - [15/Mar/2026:13:21:08 +0000] "GET /home HTTP/1.1" 200 1294
+192.168.1.10 - - [15/Mar/2026:13:21:08 +0000] "GET /home HTTP/1.1" 200 406
+Mar 15 12:34:38 server sshd[3675]: Failed password for root from 185.220.101.5 port 21573 ssh2
+Mar 15 12:38:46 server sshd[9444]: Accepted password for root from 172.16.0.8 port 19449 ssh2
+172.16.0.8 - - [15/Mar/2026:13:21:08 +0000] "GET /about HTTP/1.1" 200 899
+185.220.101.5 - - [15/Mar/2026:13:21:08 +0000] "GET /config HTTP/1.1" 403 1324
+Mar 15 12:53:11 server sshd[6583]: Failed password for root from 185.220.101.5 port 34478 ssh2
+192.168.1.15 - - [15/Mar/2026:13:21:08 +0000] "GET / HTTP/1.1" 200 412
+Mar 15 12:39:50 server sshd[4710]: Failed password for root from 185.220.101.5 port 15077 ssh2
+185.220.101.5 - - [15/Mar/2026:13:21:08 +0000] "GET /login HTTP/1.1" 401 447
+10.0.0.2 - - [15/Mar/2026:13:21:08 +0000] "GET / HTTP/1.1" 200 1293
+Mar 15 12:21:38 server sshd[6960]: Accepted password for chetan from 192.168.1.10 port 20303 ssh2
+192.168.1.15 - - [15/Mar/2026:13:21:08 +0000] "GET /home HTTP/1.1" 200 383
+Mar 15 13:12:32 server sshd[2686]: Accepted password for admin from 192.168.1.10 port 22368 ssh2
+Mar 15 12:56:35 server sshd[4576]: Accepted password for chetan from 10.0.0.2 port 11466 ssh2
+10.0.0.2 - - [15/Mar/2026:13:21:08 +0000] "GET /home HTTP/1.1" 200 1306
+10.0.0.2 - - [15/Mar/2026:13:21:08 +0000] "GET /products HTTP/1.1" 200 504
+192.168.1.15 - - [15/Mar/2026:13:21:08 +0000] "GET /home HTTP/1.1" 200 1344
+192.168.1.10 - - [15/Mar/2026:13:21:08 +0000] "GET /products HTTP/1.1" 200 1132
+Mar 15 13:10:50 server sshd[3001]: Accepted password for root from 192.168.1.15 port 49976 ssh2
+192.168.1.15 - - [15/Mar/2026:13:21:08 +0000] "GET /about HTTP/1.1" 200 1274
+10.0.0.2 - - [15/Mar/2026:13:21:08 +0000] "GET /about HTTP/1.1" 200 625

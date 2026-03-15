@@ -1,0 +1,8 @@
+Mar 12 02:11:04 server sshd[1234]: Failed password for invalid user admin from 192.168.1.5 port 54422 ssh2
+Mar 12 02:11:18 server sshd[1235]: Failed password for invalid user root from 192.168.1.5 port 54423 ssh2
+Mar 12 02:11:29 server sshd[1236]: Failed password for invalid user test from 192.168.1.5 port 54424 ssh2
+Mar 12 02:11:40 server sshd[1237]: Failed password for invalid user oracle from 192.168.1.5 port 54425 ssh2
+Mar 12 02:11:49 server sshd[1238]: Failed password for invalid user backup from 192.168.1.5 port 54426 ssh2
+Mar 12 02:12:03 server sshd[1239]: Failed password for invalid user ubuntu from 192.168.1.5 port 54427 ssh2
+Mar 12 02:12:20 server sshd[1240]: Failed password for invalid user admin from 192.168.1.5 port 54428 ssh2
+Mar 12 02:12:58 server sshd[1241]: Accepted password for ops from 192.168.1.5 port 54430 ssh2

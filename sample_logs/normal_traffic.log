@@ -1,0 +1,5 @@
+198.51.100.10 - - [12/Mar/2026:09:00:01 +0000] "GET / HTTP/1.1" 200 1200 "-" "Mozilla/5.0"
+198.51.100.10 - - [12/Mar/2026:09:00:12 +0000] "GET /about HTTP/1.1" 200 840 "-" "Mozilla/5.0"
+198.51.100.11 - - [12/Mar/2026:09:00:21 +0000] "GET /products HTTP/1.1" 200 910 "-" "Mozilla/5.0"
+198.51.100.11 - - [12/Mar/2026:09:00:34 +0000] "GET /contact HTTP/1.1" 200 700 "-" "Mozilla/5.0"
+Mar 12 09:03:04 server sshd[2201]: Accepted password for analyst from 198.51.100.12 port 55010 ssh2
